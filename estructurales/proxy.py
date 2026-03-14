@@ -1,7 +1,3 @@
-# Patron de Diseño: Proxy
-# Tipo: Estructural
-# Lenguaje: Python
-
 from abc import ABC, abstractmethod
 
 
